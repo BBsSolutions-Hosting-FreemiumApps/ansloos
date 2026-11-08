@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">Demonstratiebeeld: stilistische bouwplaats met steiger en bakstenen muur</title>
+  <rect width="800" height="600" fill="#eef0ee"/>
+  <rect y="430" width="800" height="170" fill="#d8d3c8"/>
+  <rect x="90" y="210" width="300" height="220" fill="#c9c2b4"/>
+  <g stroke="#8d8577" stroke-width="3" fill="none">
+    <path d="M90 260h300M90 320h300M90 380h300"/>
+    <path d="M150 210v220M240 210v220M330 210v220"/>
+    <path d="M90 260l60-50M90 320l150-110M90 380l240-170"/>
+  </g>
+  <g fill="#a0522d">
+    <rect x="430" y="330" width="46" height="22" rx="2"/>
+    <rect x="476" y="330" width="46" height="22" rx="2" opacity=".8"/>
+    <rect x="430" y="352" width="46" height="22" rx="2" opacity=".8"/>
+    <rect x="476" y="352" width="46" height="22" rx="2"/>
+    <rect x="453" y="374" width="46" height="22" rx="2"/>
+  </g>
+  <g stroke="#5f584c" stroke-width="8" stroke-linecap="round">
+    <path d="M560 470V210"/>
+    <path d="M560 210h130"/>
+    <path d="M560 240l90 60"/>
+    <path d="M650 210v40"/>
+  </g>
+  <rect x="640" y="250" width="44" height="34" fill="#b3531f" rx="3"/>
+  <rect x="70" y="470" width="120" height="14" fill="#6b655a" rx="4"/>
+  <rect x="200" y="470" width="90" height="14" fill="#6b655a" rx="4" opacity=".7"/>
+  <text x="400" y="555" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" fill="#544e44">Demonstratiebeeld — geen echte werffoto</text>
+</svg>

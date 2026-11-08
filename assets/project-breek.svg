@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="p1t">
+  <title id="p1t">Projectplaceholder breekwerken</title>
+  <rect width="640" height="480" fill="#e8e5dd"/>
+  <rect x="60" y="70" width="520" height="280" fill="#cfc9bc"/>
+  <g stroke="#8d8577" stroke-width="6" fill="none">
+    <path d="M60 140h520M60 210h520M60 280h520M180 70v280M340 70v280M500 70v280"/>
+  </g>
+  <path d="M380 210l60-70 40 30-60 70z" fill="#a0522d"/>
+  <path d="M300 350l120-140 26 20-120 140z" fill="#7a3d20"/>
+  <text x="320" y="415" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#4a453c">[PROJECTFOTO]</text>
+  <text x="320" y="448" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#6b655a">Demonstratiebeeld — geen echt project</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="p2t">
+  <title id="p2t">Projectplaceholder ruwbouw</title>
+  <rect width="640" height="480" fill="#e8e5dd"/>
+  <rect x="90" y="110" width="460" height="240" fill="#c9c2b4"/>
+  <g fill="#a0522d">
+    <rect x="90" y="110" width="57" height="30"/>
+    <rect x="147" y="110" width="57" height="30" opacity=".75"/>
+    <rect x="204" y="110" width="57" height="30"/>
+    <rect x="261" y="110" width="57" height="30" opacity=".75"/>
+    <rect x="318" y="110" width="57" height="30"/>
+    <rect x="375" y="110" width="57" height="30" opacity=".75"/>
+    <rect x="432" y="110" width="57" height="30"/>
+    <rect x="489" y="110" width="61" height="30"/>
+    <rect x="118" y="140" width="57" height="30" opacity=".75"/>
+    <rect x="175" y="140" width="57" height="30"/>
+    <rect x="232" y="140" width="57" height="30" opacity=".75"/>
+    <rect x="289" y="140" width="57" height="30"/>
+    <rect x="346" y="140" width="57" height="30" opacity=".75"/>
+    <rect x="403" y="140" width="57" height="30"/>
+    <rect x="460" y="140" width="57" height="30" opacity=".75"/>
+  </g>
+  <g stroke="#6b655a" stroke-width="5" fill="none">
+    <path d="M90 350v30M550 350v30M90 365h460"/>
+  </g>
+  <text x="320" y="415" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#4a453c">[PROJECTFOTO]</text>
+  <text x="320" y="448" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#6b655a">Demonstratiebeeld — geen echt project</text>
+</svg>

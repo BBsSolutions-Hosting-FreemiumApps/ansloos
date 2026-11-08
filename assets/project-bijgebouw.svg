@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="p3t">
+  <title id="p3t">Projectplaceholder bijgebouw</title>
+  <rect width="640" height="480" fill="#e8e5dd"/>
+  <rect x="130" y="170" width="380" height="180" fill="#c9c2b4"/>
+  <path d="M110 170l210-90 210 90z" fill="#8a5a2b"/>
+  <rect x="290" y="240" width="70" height="110" fill="#6b655a"/>
+  <rect x="170" y="220" width="60" height="60" fill="#e8e5dd" stroke="#8d8577" stroke-width="5"/>
+  <rect x="420" y="220" width="60" height="60" fill="#e8e5dd" stroke="#8d8577" stroke-width="5"/>
+  <rect x="130" y="350" width="380" height="14" fill="#a29a8a"/>
+  <text x="320" y="415" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#4a453c">[PROJECTFOTO]</text>
+  <text x="320" y="448" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#6b655a">Demonstratiebeeld — geen echt project</text>
+</svg>
